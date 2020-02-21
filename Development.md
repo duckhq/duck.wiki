@@ -56,14 +56,6 @@ Start by going into the `web` directory. Install all dependencies and then run t
 
 ## 3. Build and run the Duck server
 
-Duck requires OpenSSL on Linux at the moment (will remove this at some point).
-
-```
-# Debian/Ubuntu
-sudo apt install libssl-dev
-sudo apt install pkg-config
-```
-
 Build and run the duck server by running the following command:
 
 ```
