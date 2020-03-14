@@ -64,4 +64,6 @@ Build and run the duck server by running the following command:
 
 ## 4. Visit the Duck UI
 
-You should now be able to load the Duck UI by visiting [http://localhost:8080?server=http://localhost:15825](http://localhost:8080?server=http://localhost:15825)
+You should now be able to load the Duck UI by visiting:
+
+* [http://localhost:8080?server=http://localhost:15825](http://localhost:8080?server=http://localhost:15825)
